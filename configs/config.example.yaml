@@ -1,0 +1,40 @@
+poll_interval_ms: 1000
+
+compact:
+  fields:
+    - cpu
+    - memory
+    - gpu
+    - vram
+  max_width_mode: normal
+
+hover:
+  enabled: true
+  sections:
+    - summary
+    - thermal
+    - network
+
+panel:
+  default_tab: overview
+  enabled_tabs:
+    - overview
+    - performance
+    - network
+    - processes
+    - storage
+    - services
+    - custom
+
+storage_watch:
+  - /
+  - "~"
+
+services_watch:
+  - docker.service
+  - virtqemud.service
+  - containerd.service
+  - bluetooth.service
+  - waydroid-container.service
+
+custom_cards: []

@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "autyan@local",
+        "Name": "autyan"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Personal system panel widget with compact summary, hover details, and a click-expanded dashboard.",
+    "Icon": "utilities-system-monitor",
+    "Id": "io.autyan.syspanel",
+    "License": "MIT",
+    "Name": "syspanel",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
